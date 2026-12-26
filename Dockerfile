@@ -1,4 +1,4 @@
-FROM golang:1.27.1-alpine3.23 AS build
+FROM golang:1.27.5-alpine3.24 AS build
 
 RUN mkdir /app
 WORKDIR /app
@@ -11,7 +11,7 @@ RUN make build
 
 
 
-FROM alpine:3.21.3
+FROM alpine:3.25.1
 
 RUN apk update && \
     apk add --no-cache git
